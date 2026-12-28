@@ -31,3 +31,15 @@ The address `https://edsoignies.be` is set in `nuxt.config.ts` (`siteUrl`).
 1. Check the result on a temporary address: `npm run deploy:staging`.
 2. Run `npm run generate`. Never skip this step: the staging build uses the same folder and is hidden from search engines.
 3. Deploy with Firebase Hosting, already configured in `firebase.json`: `firebase deploy --only hosting`.
+
+## License
+
+The code is under the [MIT license](LICENSE).
+
+The license does not cover the content, which may not be reused without permission from the association:
+
+- its name and logo, including the heart drawn from it (`public/images/logo.png`, `symbole.png`, `partage.png`, the icons in `public`, and the drawing in `app/components/HeartLogo.vue`);
+- the texts in `i18n/locales`;
+- its contact and bank details, and the donation QR code (`public/images/qr-don.png`).
+
+The photos come from Unsplash and stay under the [Unsplash license](https://unsplash.com/license).
