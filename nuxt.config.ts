@@ -29,6 +29,14 @@ export default defineNuxtConfig({
       ],
     },
   },
+  vite: {
+    $client: {
+      build: {
+        /** Lists every library sent to visitors. Nuxt only publishes what is in `_nuxt`. Fonts and icons are in `public/font-and-icon-licenses.txt`. */
+        license: { fileName: '_nuxt/third-party-licenses.txt' },
+      },
+    },
+  },
   site: {
     url: siteUrl,
     name: association.name,
