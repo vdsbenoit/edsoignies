@@ -6,9 +6,9 @@ usePageSeo('home')
 const dialog = useTemplateRef('dialog')
 
 const groups = [
-  { key: 'youth', color: 'var(--color-leaf)' },
-  { key: 'families', color: 'var(--color-green)' },
-  { key: 'volunteers', color: 'var(--color-teal)' },
+  { key: 'youth', card: 'card--leaf' },
+  { key: 'families', card: '' },
+  { key: 'volunteers', card: 'card--teal' },
 ] as const
 
 const activities = [
@@ -49,9 +49,8 @@ const activities = [
             {{ ' ' }}
             <span class="title__line">{{ $t('association.titleEnd') }}</span>
           </h2>
-          <div class="grid" style="--grid-min: 17rem">
-            <div v-for="group in groups" :key="group.key" class="stack stack--sm">
-              <span class="dot" :style="{ '--dot-color': group.color }" />
+          <div class="groups">
+            <div v-for="group in groups" :key="group.key" class="card stack stack--sm" :class="group.card">
               <h3 class="heading">
                 {{ $t(`association.${group.key}.title`) }}
               </h3>
@@ -81,22 +80,21 @@ const activities = [
             <h2 class="title">
               {{ $t('activities.title') }}
             </h2>
-            <i18n-t keypath="activities.text" tag="p" class="activities__intro" scope="global">
-              <template #link>
-                <a class="link" :href="association.facebook">{{ $t('activities.link') }}</a>
-              </template>
-            </i18n-t>
+            <p class="activities__intro">
+              {{ $t('activities.text') }}
+              <a class="link" :href="association.facebook">{{ $t('activities.link') }}</a>.
+            </p>
           </div>
-          <div class="grid">
-            <figure v-for="(activity, index) in activities" :key="activity.key" class="stack">
+          <div class="activities">
+            <figure v-for="(activity, index) in activities" :key="activity.key" class="activity">
               <NuxtImg
-                class="leaf"
+                class="leaf activity__image"
                 :class="{ 'leaf--flip': index % 2 }"
-                :style="{ '--leaf-ratio': '4 / 5', '--leaf-position': activity.position }"
+                :style="{ '--leaf-position': activity.position }"
                 :src="`/images/${activity.image}.jpg`"
                 :alt="$t(`activities.${activity.key}.imageAlt`)"
                 width="560"
-                sizes="xs:100vw sm:50vw lg:25vw xl:280px"
+                sizes="xs:160px lg:25vw xl:280px"
                 format="webp"
                 loading="lazy"
               />
@@ -110,9 +108,9 @@ const activities = [
       </section>
 
       <section class="section section--dark">
-        <div class="container split">
-          <NuxtImg class="leaf leaf--flip" style="--leaf-ratio: 5 / 4; --leaf-position: 65% 50%" src="/images/foret.jpg" :alt="$t('weekend.imageAlt')" width="1800" height="1322" sizes="xs:100vw sm:100vw md:50vw xl:620px" format="webp" loading="lazy" />
-          <div class="stack">
+        <div class="container split weekend">
+          <NuxtImg class="leaf leaf--flip weekend__image" style="--leaf-position: 65% 50%" src="/images/foret.jpg" :alt="$t('weekend.imageAlt')" width="1800" height="1322" sizes="xs:240px md:50vw xl:620px" format="webp" loading="lazy" />
+          <div class="stack weekend__text">
             <h2 class="title">
               {{ $t('weekend.title') }}
             </h2>
@@ -164,6 +162,8 @@ const activities = [
 
 <style scoped>
 .hero {
+  /* Once the columns stack, the heart comes first. */
+  flex-wrap: wrap-reverse;
   gap: 2.5rem;
   padding-block: clamp(1.5rem, 3vw, 2.5rem) clamp(3rem, 6vw, 5rem);
 }
@@ -179,5 +179,88 @@ const activities = [
 .activities__intro {
   max-width: 40rem;
   font-size: 1.2rem;
+}
+
+.groups {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (width >= 60rem) {
+  .groups {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Small screens: a thumbnail beside its text. Large screens: tall pictures in four columns. */
+.activities {
+  display: grid;
+  gap: 1.5rem 2rem;
+}
+
+.activity {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.activity__image {
+  --leaf-ratio: 1;
+
+  flex: none;
+  width: clamp(6.5rem, 30vw, 8rem);
+}
+
+@media (width >= 40rem) {
+  .activities {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (width >= 64rem) {
+  .activities {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .activity {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .activity__image {
+    --leaf-ratio: 4 / 5;
+
+    width: 100%;
+  }
+}
+
+.weekend__image {
+  --leaf-ratio: 5 / 4;
+}
+
+/* Small screens: a small picture on the left of the text. */
+@media (width < 54rem) {
+  .weekend {
+    display: grid;
+    grid-template-columns: clamp(6.5rem, 30vw, 15rem) 1fr;
+    gap: 1.25rem;
+  }
+
+  .weekend__image {
+    --leaf-ratio: 1;
+
+    min-width: 0;
+  }
+}
+
+/* Phones: only the title fits beside the picture, the text takes the full width below. */
+@media (width < 35rem) {
+  .weekend__text {
+    display: contents;
+  }
+
+  .weekend__text > p {
+    grid-column: 1 / -1;
+  }
 }
 </style>
