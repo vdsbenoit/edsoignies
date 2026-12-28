@@ -1,0 +1,38 @@
+{
+  "name": "website-eds",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/fonts": "^1.2.2",
+    "@nuxt/image": "^2.2.1",
+    "@nuxtjs/i18n": "^10.8.0",
+    "@nuxtjs/robots": "^7.3.1",
+    "@nuxtjs/sitemap": "^9.4.1",
+    "nuxt": "^4.7.1",
+    "nuxt-schema-org": "^7.2.0",
+    "sharp": "^0.35.6",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^10.0.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "eslint-plugin-format": "^2.0.1",
+    "eslint-plugin-vuejs-accessibility": "^2.6.3",
+    "typescript": "~5.9",
+    "vue-tsc": "^3.4.5"
+  }
+}
