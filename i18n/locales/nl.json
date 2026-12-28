@@ -1,0 +1,236 @@
+{
+  "seo": {
+    "home": {
+      "title": "Les enfants de la différence de Soignies, vzw verstandelijke beperking",
+      "description": "Sinds 2005 begeleiden onze vrijwilligers in Zinnik kinderen en jongeren met een verstandelijke beperking en hun gezin: activiteiten in het weekend, ademruimte en steun."
+    },
+    "easy": {
+      "title": "Makkelijk te lezen versie, Les enfants de la différence de Soignies",
+      "description": "Onze vereniging voorgesteld in makkelijke taal: wie we zijn, wat we doen, hoe u kunt helpen en hoe u ons bereikt."
+    }
+  },
+  "nav": {
+    "skip": "Naar de inhoud",
+    "main": "Hoofdnavigatie",
+    "legalForm": "VZW",
+    "association": "De vereniging",
+    "histoire": "Geschiedenis",
+    "activites": "Activiteiten",
+    "contact": "Contact",
+    "support": "Steun ons",
+    "language": "Taal: {name}",
+    "top": "Terug naar boven"
+  },
+  "reading": {
+    "label": "Leeshulp",
+    "standard": "Gewone versie",
+    "standardHint": "De volledige website",
+    "easy": "Makkelijk te lezen",
+    "easyHint": "Korte zinnen en foto’s",
+    "dyslexia": "Aangepast aan dyslexie",
+    "dyslexiaHint": "Ander lettertype, meer ruimte"
+  },
+  "hero": {
+    "tagline": "Anders opgroeien, maar nooit alleen.",
+    "text": "Sinds 2005 staan onze vrijwilligers klaar voor kinderen en jongeren met een verstandelijke beperking, hun ouders, hun broers en hun zussen.",
+    "support": "Steun de vereniging",
+    "contact": "Contacteer ons",
+    "imageAlt": "Het hart van het logo: links lacht een jongen met het syndroom van Down, rechts knuffelt een jonge vrouw met het syndroom van Down haar hond"
+  },
+  "values": {
+    "label": "Onze waarden",
+    "words": [
+      "ontmoeting",
+      "waardigheid",
+      "luisteren",
+      "inclusie",
+      "respect",
+      "delen",
+      "emancipatie",
+      "steun",
+      "solidariteit"
+    ]
+  },
+  "association": {
+    "titleStart": "Drie figuren in het logo,",
+    "titleEnd": "drie redenen om er te zijn",
+    "youth": {
+      "title": "Jongeren die anders zijn",
+      "text": "Gevarieerde activiteiten, op maat van ieders mogelijkheden, om hun talenten en zelfstandigheid te ontwikkelen."
+    },
+    "families": {
+      "title": "Hun gezin",
+      "text": "Ouders, broers en zussen vinden hier een luisterend oor, ademruimte en concrete steun als het moeilijk gaat, menselijk, sociaal of financieel."
+    },
+    "volunteers": {
+      "title": "De vrijwilligers",
+      "text": "Zij houden de vereniging draaiende sinds 2005. Ze begeleiden de activiteiten, de uitstappen en de avonden, zodat ouders op adem kunnen komen."
+    }
+  },
+  "history": {
+    "title": "Het begon allemaal in 2005",
+    "text1": "Vrijwilligers uit Zinnik besluiten iets te doen in hun eigen buurt, voor kinderen met autisme, het syndroom van Down of een andere verstandelijke beperking. Het idee is niet veranderd: mensen verwelkomen, dichtbij blijven en ieders waardigheid respecteren.",
+    "text2": "Door de jaren heen hebben we de activiteiten gevarieerd, het team vernieuwd en banden gesmeed met organisaties uit de streek. We zijn gegroeid zonder ooit boven onze middelen te leven.",
+    "text3": "Ook vandaag is onze vzw klein en draait ze op vrijwilligers. Ze werkt dicht bij de gezinnen, met de steun van La Source, een school voor buitengewoon onderwijs, en van de stad Zinnik.",
+    "imageAlt": "Een man en een jongeman met een pet schateren het uit, oog in oog"
+  },
+  "activities": {
+    "title": "Elkaar ontmoeten, daar draait het om",
+    "text": "Schilderen, koken, wandelen of een dier benaderen: het is in de eerste plaats een kans om elkaar te ontmoeten en banden te smeden. De activiteiten vinden plaats in het weekend. De planning staat {link}.",
+    "link": "op onze Facebookpagina",
+    "art": {
+      "title": "Creatieve ateliers",
+      "text": "Tekenen, schilderen, toneel.",
+      "imageAlt": "Een jongetje met het syndroom van Down tekent met een potlood"
+    },
+    "cooking": {
+      "title": "Koken",
+      "text": "Samen klaarmaken, samen proeven.",
+      "imageAlt": "Een meisje en een oudere dame kneden deeg in een keuken"
+    },
+    "sport": {
+      "title": "Sport en spel",
+      "text": "Bewegen op eigen tempo.",
+      "imageAlt": "Een jongeman steekt juichend zijn armen omhoog op een schommel"
+    },
+    "animals": {
+      "title": "Met dieren",
+      "text": "Contact dat rust brengt.",
+      "imageAlt": "Een klein meisje zit in het gras bij een paard"
+    }
+  },
+  "weekend": {
+    "title": "Het weekend waar iedereen naar uitkijkt",
+    "text": "Een tiental jongeren vertrekt samen met hun ouders, broers en zussen. Onze begeleidsters zorgen voor de activiteiten, de wandelingen en de avonden. Intussen kunnen de ouders uitrusten en met elkaar praten.",
+    "imageAlt": "Een volwassene en een kind wandelen naast elkaar op een bospad"
+  },
+  "support": {
+    "titleStart": "Geen subsidies.",
+    "titleEnd": "Alles komt van u.",
+    "text": "Particulieren, bedrijven, Soroptimist, Rotary en Cap48 houden de vereniging in leven. We vermelden elke steun tijdens onze evenementen en in ons jaarverslag.",
+    "partner": "Word officiële partner"
+  },
+  "donation": {
+    "title": "Doe een gift",
+    "text": "Een kleine gift helpt een weekendactiviteit te betalen. Een grotere brengt ons dichter bij de € 5.000 voor het grote jaarlijkse weekend. Elk bedrag telt.",
+    "iban": "IBAN:",
+    "communication": "Mededeling: Don",
+    "tax": "Giften zijn niet fiscaal aftrekbaar."
+  },
+  "qr": {
+    "title": "Betalen met QR",
+    "close": "Sluiten",
+    "steps": {
+      "1": {
+        "title": "Open eerst uw bankapp.",
+        "text": "De camera van uw telefoon volstaat niet."
+      },
+      "2": {
+        "title": "Kies de optie “betalen met QR-code”.",
+        "text": "De naam verschilt van bank tot bank."
+      },
+      "3": {
+        "title": "Scan deze QR-code.",
+        "text": "Vul het bedrag van uw keuze in en bevestig."
+      }
+    },
+    "alt": "QR-code voor een gift aan {name}, IBAN {iban}, mededeling Don",
+    "phoneTitle": "Zit u al op uw telefoon?",
+    "phoneText": "Kopieer het IBAN en doe een overschrijving met de mededeling “Don”.",
+    "copy": {
+      "idle": "IBAN kopiëren",
+      "done": "IBAN gekopieerd",
+      "failed": "Kopiëren mislukt"
+    }
+  },
+  "contact": {
+    "title": "Contacteer ons",
+    "text": "Gezinnen, vrijwilligers, bedrijven: één adres.",
+    "facebook": "Onze Facebookpagina",
+    "office": "Maatschappelijke zetel"
+  },
+  "error": {
+    "notFound": "Deze pagina bestaat niet",
+    "generic": "Er is iets misgegaan",
+    "home": "Terug naar de startpagina"
+  },
+  "easy": {
+    "intro": {
+      "imageAlt": "Een jongeman met zijn mama en papa. Ze lachen.",
+      "lines": [
+        "Wij zijn een **vereniging**.",
+        "Een vereniging is een groep mensen.",
+        "Die mensen hebben samen een plan.",
+        "Wij helpen jongeren met een verstandelijke beperking.",
+        "Wij helpen ook hun familie."
+      ]
+    },
+    "who": {
+      "title": "Wie zijn wij?",
+      "imageAlt": "Twee mannen lachen samen.",
+      "lines": [
+        "Onze vereniging bestaat sinds 2005.",
+        "Onze vereniging is in Zinnik.",
+        "**Vrijwilligers** organiseren de activiteiten.",
+        "Een vrijwilliger is iemand die helpt.",
+        "Een vrijwilliger krijgt geen geld."
+      ]
+    },
+    "what": {
+      "title": "Wat doen wij?",
+      "imageAlt": "Een kind tekent met een potlood.",
+      "lines": [
+        "Wij organiseren activiteiten **in het weekend**.",
+        "U ontmoet andere mensen.",
+        "U kunt bijvoorbeeld:"
+      ],
+      "list": [
+        "tekenen en schilderen",
+        "koken",
+        "sporten",
+        "spelen",
+        "dieren ontmoeten."
+      ],
+      "after": [
+        "De data staan op onze Facebookpagina.",
+        "Facebook is een website."
+      ],
+      "button": "Bekijk de data"
+    },
+    "weekend": {
+      "title": "Het grote weekend",
+      "imageAlt": "Een volwassene en een kind wandelen in het bos.",
+      "lines": [
+        "Elk jaar gaan we samen een weekend weg.",
+        "De jongeren komen met hun familie.",
+        "De vrijwilligers zorgen voor de activiteiten.",
+        "De ouders kunnen rusten."
+      ]
+    },
+    "help": {
+      "title": "Hoe kunt u ons helpen?",
+      "imageAlt": "Een dame en een meisje koken samen.",
+      "lines": [
+        "U kunt geld geven aan de vereniging.",
+        "Met dat geld betalen we de activiteiten.",
+        "U kunt geld geven via uw bank.",
+        "Ons rekeningnummer is:"
+      ],
+      "after": [
+        "Schrijf bij de mededeling: **Don**",
+        "Uw gift verandert niets aan uw belastingen."
+      ]
+    },
+    "contact": {
+      "title": "Hoe bereikt u ons?",
+      "imageAlt": "Het logo van onze vereniging.",
+      "lines": [
+        "Hebt u een vraag?",
+        "Stuur ons een e-mail.",
+        "Ons e-mailadres is:"
+      ],
+      "button": "Schrijf een e-mail",
+      "address": "Ons adres is:"
+    }
+  }
+}

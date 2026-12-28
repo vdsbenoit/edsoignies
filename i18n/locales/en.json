@@ -1,0 +1,236 @@
+{
+  "seo": {
+    "home": {
+      "title": "Les enfants de la différence de Soignies, disability charity in Belgium",
+      "description": "Since 2005, our volunteers in Soignies, Belgium, have supported children and young people with intellectual disabilities and their families: weekend activities, respite and help."
+    },
+    "easy": {
+      "title": "Easy read version, Les enfants de la différence de Soignies",
+      "description": "Our association in easy-to-read English: who we are, what we do, how to help us and how to contact us."
+    }
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "main": "Main navigation",
+    "legalForm": "ASBL",
+    "association": "About us",
+    "histoire": "Our story",
+    "activites": "Activities",
+    "contact": "Contact",
+    "support": "Support us",
+    "language": "Language: {name}",
+    "top": "Back to top"
+  },
+  "reading": {
+    "label": "Reading help",
+    "standard": "Standard version",
+    "standardHint": "The full website",
+    "easy": "Easy read",
+    "easyHint": "Short sentences and pictures",
+    "dyslexia": "Dyslexia-friendly",
+    "dyslexiaHint": "Different font, more space"
+  },
+  "hero": {
+    "tagline": "Growing up different, but never alone.",
+    "text": "Since 2005, our volunteers have stood by children and young people with intellectual disabilities, their parents, their brothers and their sisters.",
+    "support": "Support the association",
+    "contact": "Contact us",
+    "imageAlt": "The heart from the logo: a young boy with Down syndrome smiles in the left petal, a young woman with Down syndrome hugs her dog in the right petal"
+  },
+  "values": {
+    "label": "Our values",
+    "words": [
+      "connection",
+      "sharing",
+      "listening",
+      "inclusion",
+      "respect",
+      "dignity",
+      "empowerment",
+      "support",
+      "solidarity"
+    ]
+  },
+  "association": {
+    "titleStart": "Three figures in the logo,",
+    "titleEnd": "three reasons to be here",
+    "youth": {
+      "title": "Young people who are different",
+      "text": "Varied activities, adapted to what each person can do, to develop their potential and independence."
+    },
+    "families": {
+      "title": "Their families",
+      "text": "Parents, brothers and sisters find someone to listen, some respite and practical support when times are hard, personally, socially or financially."
+    },
+    "volunteers": {
+      "title": "The volunteers",
+      "text": "They have kept the association going since 2005. They run the activities, outings and evenings, so that parents can catch their breath."
+    }
+  },
+  "history": {
+    "title": "It all began in 2005",
+    "text1": "Volunteers from Soignies decide to act close to home, for children with autism, Down syndrome or another intellectual disability. The idea has not changed: welcome people, stay close to them and respect everyone’s dignity.",
+    "text2": "Over the years, we have varied our activities, renewed the team and built ties with organizations in the region. We have grown without ever living beyond our means.",
+    "text3": "Today, our association is still small and run by volunteers. It works closely with families, with the support of La Source, a special education school, and the town of Soignies.",
+    "imageAlt": "A man and a young man in a cap laugh out loud, face to face"
+  },
+  "activities": {
+    "title": "Meeting each other comes first",
+    "text": "Painting, cooking, walking or getting close to an animal is first of all a chance to meet and form bonds. Activities take place on weekends. The schedule is available {link}.",
+    "link": "on our Facebook page",
+    "art": {
+      "title": "Art workshops",
+      "text": "Drawing, painting, theater.",
+      "imageAlt": "A little boy with Down syndrome draws with a pencil"
+    },
+    "cooking": {
+      "title": "Cooking",
+      "text": "We cook together, we taste together.",
+      "imageAlt": "A young girl and an older woman knead dough in a kitchen"
+    },
+    "sport": {
+      "title": "Sports and games",
+      "text": "Moving at your own pace.",
+      "imageAlt": "A young man raises his arms with joy on a swing"
+    },
+    "animals": {
+      "title": "With animals",
+      "text": "Contact that soothes.",
+      "imageAlt": "A little girl sits in the grass near a horse"
+    }
+  },
+  "weekend": {
+    "title": "The weekend everyone looks forward to",
+    "text": "About ten young people go away with their parents, brothers and sisters. Our activity leaders take care of the activities, walks and evenings. Meanwhile, the parents rest and talk with each other.",
+    "imageAlt": "An adult and a child walk side by side on a forest path"
+  },
+  "support": {
+    "titleStart": "No subsidies.",
+    "titleEnd": "It all comes from you.",
+    "text": "Individuals, companies, Soroptimist, Rotary and Cap48 keep the association alive. We mention every supporter at our events and in our annual report.",
+    "partner": "Become an official partner"
+  },
+  "donation": {
+    "title": "Make a donation",
+    "text": "A small donation helps pay for a weekend activity. A larger one brings us closer to the €5,000 needed for the big annual weekend. Every amount counts.",
+    "iban": "IBAN:",
+    "communication": "Payment reference: Don",
+    "tax": "Donations are not tax-deductible."
+  },
+  "qr": {
+    "title": "Pay by QR code",
+    "close": "Close",
+    "steps": {
+      "1": {
+        "title": "Open your banking app first.",
+        "text": "Your phone’s camera is not enough."
+      },
+      "2": {
+        "title": "Choose the “pay by QR code” option.",
+        "text": "Its name varies from bank to bank."
+      },
+      "3": {
+        "title": "Scan this QR code.",
+        "text": "Enter the amount of your choice, then confirm."
+      }
+    },
+    "alt": "QR code for a donation to {name}, IBAN {iban}, payment reference Don",
+    "phoneTitle": "Already on your phone?",
+    "phoneText": "Copy the IBAN and make a transfer with the reference “Don”.",
+    "copy": {
+      "idle": "Copy the IBAN",
+      "done": "IBAN copied",
+      "failed": "Could not copy"
+    }
+  },
+  "contact": {
+    "title": "Contact us",
+    "text": "Families, volunteers, companies: one address.",
+    "facebook": "Our Facebook page",
+    "office": "Registered office"
+  },
+  "error": {
+    "notFound": "This page does not exist",
+    "generic": "Something went wrong",
+    "home": "Back to the home page"
+  },
+  "easy": {
+    "intro": {
+      "imageAlt": "A young man with his mom and dad. They are smiling.",
+      "lines": [
+        "We are an **association**.",
+        "An association is a group of people.",
+        "These people have a plan together.",
+        "We help young people with an intellectual disability.",
+        "We also help their families."
+      ]
+    },
+    "who": {
+      "title": "Who are we?",
+      "imageAlt": "Two men laugh together.",
+      "lines": [
+        "Our association started in 2005.",
+        "Our association is in Soignies, in Belgium.",
+        "**Volunteers** organize the activities.",
+        "A volunteer is a person who helps.",
+        "A volunteer does not get money."
+      ]
+    },
+    "what": {
+      "title": "What do we do?",
+      "imageAlt": "A child draws with a pencil.",
+      "lines": [
+        "We organize activities **on weekends**.",
+        "You meet other people.",
+        "For example, you can:"
+      ],
+      "list": [
+        "draw and paint",
+        "cook",
+        "play sports",
+        "play games",
+        "meet animals."
+      ],
+      "after": [
+        "The dates are on our Facebook page.",
+        "Facebook is a website."
+      ],
+      "button": "See the dates"
+    },
+    "weekend": {
+      "title": "The big weekend",
+      "imageAlt": "An adult and a child walk in the forest.",
+      "lines": [
+        "Every year, we go away for a weekend together.",
+        "The young people come with their families.",
+        "The volunteers take care of the activities.",
+        "The parents can rest."
+      ]
+    },
+    "help": {
+      "title": "How can you help us?",
+      "imageAlt": "A woman and a little girl cook together.",
+      "lines": [
+        "You can give money to the association.",
+        "This money pays for the activities.",
+        "You can give money with your bank.",
+        "Our account number is:"
+      ],
+      "after": [
+        "In the payment reference, write: **Don**",
+        "Your donation does not change your taxes."
+      ]
+    },
+    "contact": {
+      "title": "How can you contact us?",
+      "imageAlt": "The logo of our association.",
+      "lines": [
+        "Do you have a question?",
+        "Send us an email.",
+        "Our email address is:"
+      ],
+      "button": "Write an email",
+      "address": "Our address is:"
+    }
+  }
+}
