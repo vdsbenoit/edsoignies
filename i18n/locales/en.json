@@ -15,6 +15,8 @@
   },
   "nav": {
     "skip": "Skip to content",
+    "menu": "Menu",
+    "tools": "Language and reading help",
     "main": "Main navigation",
     "legalForm": "ASBL",
     "association": "About us",
@@ -22,18 +24,18 @@
     "activites": "Activities",
     "contact": "Contact",
     "support": "Support us",
+    "languages": "Languages",
     "language": "Language: {name}",
     "top": "Back to top",
     "privacy": "Privacy"
   },
   "reading": {
     "label": "Reading help",
-    "standard": "Standard version",
-    "standardHint": "The full website",
     "easy": "Easy read",
     "easyHint": "Short sentences and pictures",
     "dyslexia": "Dyslexia-friendly",
-    "dyslexiaHint": "Different font, more space"
+    "dyslexiaHint": "Specialized font, more space",
+    "activeHint": "On. Click to turn off."
   },
   "hero": {
     "tagline": "Growing up different, but never alone.",

@@ -1,42 +1,17 @@
 <script setup lang="ts">
-const { label, icon } = defineProps<{
+/**
+ * The `trigger` slot fills the button. Without visible text in it, `accessibleLabel` is required.
+ * On small screens there is no button: the options are always visible, side by side.
+ */
+const { label, accessibleLabel } = defineProps<{
   label: string
-  icon: 'globe' | 'book'
   accessibleLabel?: string
 }>()
 
-const open = ref(false)
 const root = useTemplateRef('root')
 const trigger = useTemplateRef('trigger')
 const panelId = useId()
-
-function close() {
-  open.value = false
-}
-
-function closeOnEscape(event: KeyboardEvent) {
-  if (event.key !== 'Escape' || !open.value)
-    return
-  close()
-  trigger.value?.focus()
-}
-
-function closeFromOutside(event: Event) {
-  if (!root.value?.contains(event.target as Node))
-    close()
-}
-
-onMounted(() => {
-  document.addEventListener('pointerdown', closeFromOutside)
-  document.addEventListener('focusin', closeFromOutside)
-  document.addEventListener('keydown', closeOnEscape)
-})
-
-onBeforeUnmount(() => {
-  document.removeEventListener('pointerdown', closeFromOutside)
-  document.removeEventListener('focusin', closeFromOutside)
-  document.removeEventListener('keydown', closeOnEscape)
-})
+const { open, close, toggle } = useDisclosure(root, trigger)
 </script>
 
 <template>
@@ -48,13 +23,12 @@ onBeforeUnmount(() => {
       :aria-label="accessibleLabel"
       :aria-expanded="open"
       :aria-controls="panelId"
-      @click="open = !open"
+      @click="toggle"
     >
-      <AppIcon :name="icon" />
-      {{ label }}
+      <slot name="trigger" />
       <AppIcon name="chevron" />
     </button>
-    <ul v-show="open" :id="panelId" class="menu__panel">
+    <ul :id="panelId" class="menu__panel" :class="{ 'menu__panel--open': open }" :aria-label="label">
       <slot :close="close" />
     </ul>
   </div>
@@ -70,7 +44,7 @@ onBeforeUnmount(() => {
   align-items: center;
   gap: 0.4rem;
   min-height: 2.75rem;
-  padding: 0 0.6rem;
+  padding: 0 0.4rem;
   border-radius: 0.75rem;
   font-size: 1rem;
   font-weight: 600;
@@ -83,10 +57,11 @@ onBeforeUnmount(() => {
 
 .menu__panel {
   position: absolute;
+  display: none;
   z-index: 10;
   right: 0;
   width: max-content;
-  min-width: 12rem;
+  min-width: var(--menu-min-width, 12rem);
   max-width: 20rem;
   margin-top: 0.4rem;
   padding: 0.5rem;
@@ -94,6 +69,10 @@ onBeforeUnmount(() => {
   border-radius: 1rem;
   background: #fff;
   box-shadow: 0 0.75rem 2rem rgb(0 60 30 / 0.18);
+}
+
+.menu__panel--open {
+  display: block;
 }
 
 .menu__item {
@@ -120,16 +99,51 @@ onBeforeUnmount(() => {
   display: block;
 }
 
-@media (max-width: 48rem) {
-  .menu {
-    position: static;
+@media (width < 64rem) {
+  .menu__trigger {
+    display: none;
   }
 
   .menu__panel {
-    right: var(--space-gutter);
-    left: var(--space-gutter);
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
     width: auto;
     max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .menu__panel > li {
+    display: flex;
+    flex: 1 1 var(--menu-option-width, 8.5rem);
+  }
+
+  .menu__item {
+    justify-content: center;
+    min-height: 3rem;
+    border: 2px solid var(--color-tint-strong);
+    border-radius: 0.75rem;
+    line-height: var(--leading-tight);
+    text-align: center;
+  }
+
+  .menu__item--active {
+    border-color: var(--color-primary);
+    background: var(--color-tint);
+  }
+
+  /* Still read by screen readers. */
+  .menu__hint {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
 </style>

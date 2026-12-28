@@ -39,6 +39,8 @@
   --space-gutter: clamp(1.25rem, 4vw, 3rem);
   --space-section: clamp(3.5rem, 7vw, 6.5rem);
 
+  --header-height: 4.5rem;
+
   --width-page: 76rem;
   --width-text: 36rem;
 

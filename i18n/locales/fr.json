@@ -15,6 +15,8 @@
   },
   "nav": {
     "skip": "Aller au contenu",
+    "menu": "Menu",
+    "tools": "Langue et aide à la lecture",
     "main": "Navigation principale",
     "legalForm": "ASBL",
     "association": "L’association",
@@ -22,18 +24,18 @@
     "activites": "Activités",
     "contact": "Contact",
     "support": "Nous soutenir",
+    "languages": "Langues",
     "language": "Langue : {name}",
     "top": "Revenir en haut",
     "privacy": "Vie privée"
   },
   "reading": {
     "label": "Aide à la lecture",
-    "standard": "Version normale",
-    "standardHint": "Le site complet",
     "easy": "Facile à lire (FALC)",
     "easyHint": "Des phrases courtes et des images",
     "dyslexia": "Adapté à la dyslexie",
-    "dyslexiaHint": "Autre police, plus d’espace"
+    "dyslexiaHint": "Police spécialisée, plus d’espace",
+    "activeHint": "Activé. Cliquez pour désactiver."
   },
   "hero": {
     "tagline": "Grandir différent, mais jamais seul.",
