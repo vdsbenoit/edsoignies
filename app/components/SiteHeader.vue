@@ -15,6 +15,12 @@ const toolsId = useId()
 const { open: toolsOpen, toggle: toggleTools } = useDisclosure(useTemplateRef('toolsRoot'), useTemplateRef('toolsTrigger'))
 
 const currentLocaleName = computed(() => locales.value.find(({ code }) => code === locale.value)?.name ?? '')
+/** On the home page itself, the router has nothing to load and would leave the scroll position as it is. */
+function scrollToTop() {
+  if (variant === 'full')
+    window.scrollTo({ top: 0 })
+}
+
 const links = [
   { key: 'association', target: '#haut' },
   { key: 'histoire', target: '#histoire' },
@@ -28,7 +34,7 @@ const links = [
   <div id="haut" tabindex="-1" />
   <header class="site-header">
     <div class="container site-header__bar" :class="{ 'site-header__bar--with-cta': variant === 'full' }">
-      <NuxtLink class="brand" :to="localePath('index')">
+      <NuxtLink class="brand" :to="localePath('index')" @click="scrollToTop">
         <img src="/images/symbole.png" alt="" width="44" height="50">
         <span class="brand__name"><span class="nowrap">{{ association.shortName }}</span> <span class="brand__status">{{ $t('nav.legalForm') }}</span></span>
       </NuxtLink>

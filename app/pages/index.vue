@@ -172,6 +172,19 @@ const activities = [
   --stack-gap: 1.75rem;
 }
 
+/* Stacked columns: a compact heart, so the title is visible without scrolling. */
+@media (width < 52rem) {
+  .hero {
+    row-gap: 0.5rem;
+    padding-top: 0.5rem;
+  }
+
+  .hero > .heart {
+    max-width: 28rem;
+    margin-inline: auto;
+  }
+}
+
 .title--two-lines {
   font-size: var(--text-title-long);
 }
