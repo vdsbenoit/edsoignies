@@ -97,7 +97,24 @@ function follow(event: PointerEvent) {
 
 watch(dyslexia, reset)
 
+/** Touch screens have no mouse to follow: each word drifts along its own random path instead. */
+const drifts = ref<Record<string, string>[]>([])
+
+function randomDrift() {
+  const between = (min: number, max: number) => min + Math.random() * (max - min)
+  const point = () => `${between(-1.3, 1.3).toFixed(2)}cqw ${between(-2, 2).toFixed(2)}cqw`
+  const duration = between(14, 22)
+  return {
+    '--drift-1': point(),
+    '--drift-2': point(),
+    '--drift-3': point(),
+    '--drift-4': point(),
+    'animationDuration': `${duration.toFixed(1)}s`,
+  }
+}
+
 onMounted(() => {
+  drifts.value = slots.map(randomDrift)
   reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
   area = list.value?.closest('section') ?? null
   area?.addEventListener('pointermove', follow)
@@ -113,11 +130,12 @@ onBeforeUnmount(() => {
 <template>
   <ul ref="list" class="words" :aria-label="$t('values.label')">
     <li
-      v-for="word in words"
+      v-for="(word, index) in words"
       :key="word.text"
       class="words__item"
       :style="{
         ...word.position,
+        ...drifts[index],
         fontSize: `${word.size}cqw`,
         color: `var(--color-${word.color})`,
         transform: `translate(${(offset.x * word.depth).toFixed(3)}cqw, ${(offset.y * word.depth).toFixed(3)}cqw)`,
@@ -142,5 +160,34 @@ onBeforeUnmount(() => {
   position: absolute;
   white-space: nowrap;
   transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+@media (pointer: coarse) and (prefers-reduced-motion: no-preference) {
+  :root:not(.dyslexia) .words__item {
+    animation: drift 18s ease-in-out infinite;
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+
+  20% {
+    translate: var(--drift-1, 0 0);
+  }
+
+  40% {
+    translate: var(--drift-2, 0 0);
+  }
+
+  60% {
+    translate: var(--drift-3, 0 0);
+  }
+
+  80% {
+    translate: var(--drift-4, 0 0);
+  }
 }
 </style>
