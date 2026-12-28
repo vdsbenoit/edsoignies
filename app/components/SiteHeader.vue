@@ -15,11 +15,11 @@ const toolsId = useId()
 const { open: toolsOpen, toggle: toggleTools } = useDisclosure(useTemplateRef('toolsRoot'), useTemplateRef('toolsTrigger'))
 
 const currentLocaleName = computed(() => locales.value.find(({ code }) => code === locale.value)?.name ?? '')
-const sections = [
-  'association',
-  'histoire',
-  'activites',
-  'contact',
+const links = [
+  { key: 'association', target: '#haut' },
+  { key: 'histoire', target: '#histoire' },
+  { key: 'activites', target: '#activites' },
+  { key: 'contact', target: '#contact' },
 ] as const
 </script>
 
@@ -49,12 +49,12 @@ const sections = [
         <div :id="menuId" class="main-menu__panel" :class="{ 'main-menu__panel--open': menuOpen }">
           <nav v-if="variant === 'full'" class="site-nav" :aria-label="$t('nav.main')">
             <a
-              v-for="section in sections"
-              :key="section"
+              v-for="link in links"
+              :key="link.key"
               class="site-nav__link"
-              :href="`#${section}`"
+              :href="link.target"
               @click="closeMenu"
-            >{{ $t(`nav.${section}`) }}</a>
+            >{{ $t(`nav.${link.key}`) }}</a>
           </nav>
 
           <div ref="toolsRoot" class="tools">
