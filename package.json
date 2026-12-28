@@ -8,6 +8,9 @@
   "scripts": {
     "dev": "nuxt dev",
     "generate": "nuxt generate",
+    "generate:staging": "NUXT_SITE_ENV=staging nuxt generate",
+    "deploy": "firebase deploy --only hosting",
+    "deploy:staging": "firebase hosting:channel:deploy test",
     "preview": "nuxt preview",
     "typecheck": "nuxt typecheck",
     "lint": "eslint",

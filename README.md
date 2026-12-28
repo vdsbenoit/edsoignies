@@ -9,6 +9,9 @@ Static website of the association, built with Nuxt, in French (default), Dutch a
 | `npm install` | Install the dependencies |
 | `npm run dev` | Start the development server |
 | `npm run generate` | Build the static site into `.output/public` |
+| `npm run generate:staging` | Same, but search engines are told not to index it |
+| `npm run deploy` | Deploy the live version to Firebase Hosting |
+| `npm run deploy:staging` | Build the staging version and publish it on a temporary Firebase address |
 | `npm run lint` / `npm run lint:fix` | Lint and format |
 | `npm run typecheck` | Check the types |
 
@@ -25,5 +28,6 @@ Static website of the association, built with Nuxt, in French (default), Dutch a
 
 The address `https://edsoignies.be` is set in `nuxt.config.ts` (`siteUrl`).
 
-1. Run `npm run generate`. For a test version that search engines must not index, run `NUXT_SITE_ENV=staging npm run generate` instead.
-2. Deploy with Firebase Hosting, already configured in `firebase.json`: `firebase deploy --only hosting --project <project-id>`.
+1. Check the result on a temporary address: `npm run deploy:staging`.
+2. Run `npm run generate`. Never skip this step: the staging build uses the same folder and is hidden from search engines.
+3. Deploy with Firebase Hosting, already configured in `firebase.json`: `firebase deploy --only hosting`.
