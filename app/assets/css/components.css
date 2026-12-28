@@ -1,0 +1,180 @@
+.display,
+.title,
+.tagline,
+.heading {
+  font-family: var(--font-title);
+  font-weight: 700;
+  letter-spacing: var(--tracking-title);
+}
+
+.display {
+  font-size: var(--text-display);
+  line-height: var(--leading-title);
+  text-wrap: balance;
+}
+
+.title {
+  font-size: var(--text-title);
+  line-height: var(--leading-title);
+  text-wrap: balance;
+}
+
+.title__line {
+  display: block;
+}
+
+.tagline {
+  color: var(--color-primary);
+  font-size: var(--text-tagline);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+}
+
+.heading {
+  font-size: var(--text-heading);
+  line-height: var(--leading-tight);
+}
+
+.heading--lg {
+  font-size: var(--text-heading-lg);
+}
+
+.lead {
+  font-size: var(--text-lg);
+}
+
+.small {
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+}
+
+.link {
+  color: var(--color-primary);
+  text-underline-offset: 0.2em;
+}
+
+.link:hover {
+  text-decoration-thickness: 3px;
+}
+
+.link--icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 2.75rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-height: 3rem;
+  padding: 0.5rem 1.5rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: var(--leading-tight);
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--color-primary-dark);
+}
+
+.button--outline {
+  border: 2px solid var(--color-primary);
+  background: #fff;
+  color: var(--color-primary);
+}
+
+.button--outline:hover {
+  background: var(--color-tint-strong);
+}
+
+.button--round {
+  flex: none;
+  width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  background: var(--color-tint);
+  color: var(--color-ink);
+}
+
+.button--round:hover {
+  background: var(--color-tint-strong);
+}
+
+/* Leaf shape taken from the petals of the logo. */
+.leaf {
+  width: 100%;
+  aspect-ratio: var(--leaf-ratio, 4 / 3);
+  object-fit: cover;
+  object-position: var(--leaf-position, 50% 50%);
+  border-radius: 45% var(--radius) 45% var(--radius);
+}
+
+.leaf--flip {
+  border-radius: var(--radius) 45% var(--radius) 45%;
+}
+
+.panel {
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border-radius: var(--radius) 6rem var(--radius) 6rem;
+  background: var(--color-tint);
+}
+
+.note {
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  background: var(--color-tint);
+}
+
+.dot {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  background: var(--dot-color, var(--color-green));
+}
+
+.steps {
+  counter-reset: step;
+}
+
+.steps > li {
+  position: relative;
+  min-height: 2.25rem;
+  padding: 0.2rem 0 0 3.15rem;
+  counter-increment: step;
+}
+
+.steps > li::before {
+  content: counter(step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  font-family: var(--font-title);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.bullets {
+  padding-left: 1.75rem;
+  list-style: disc;
+}
+
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: 1rem;
+  left: 1rem;
+}

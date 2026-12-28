@@ -1,0 +1,85 @@
+.container {
+  width: 100%;
+  max-width: calc(var(--width-page) + 2 * var(--space-gutter));
+  margin-inline: auto;
+  padding-inline: var(--space-gutter);
+}
+
+.section {
+  padding-block: var(--space-section);
+}
+
+.section--tint {
+  background: var(--color-tint);
+}
+
+.section--dark {
+  background: var(--color-primary-dark);
+  color: #fff;
+}
+
+.stack {
+  --stack-gap: 1.25rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-gap);
+}
+
+.stack--sm {
+  --stack-gap: 0.75rem;
+}
+
+.stack--lg {
+  --stack-gap: 3rem;
+}
+
+.stack--start {
+  align-items: flex-start;
+}
+
+/* Two columns that wrap by themselves when they get too narrow. */
+.split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2.5rem 4rem;
+}
+
+.split > * {
+  flex: 1 1 var(--split-min, 22rem);
+  min-width: min(100%, 15rem);
+}
+
+.split--top {
+  align-items: flex-start;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min, 15rem)), 1fr));
+  gap: 2rem;
+}
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.measure {
+  max-width: var(--width-text);
+}
+
+.visually-hidden:not(:focus, :active) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
