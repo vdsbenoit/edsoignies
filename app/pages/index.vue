@@ -173,7 +173,7 @@ const activities = [
 }
 
 .title--two-lines {
-  font-size: max(min(7vw, 2.1rem), min(3.8vw, 3.4rem));
+  font-size: var(--text-title-long);
 }
 
 .activities__intro {

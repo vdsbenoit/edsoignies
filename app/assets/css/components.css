@@ -33,6 +33,7 @@
 .heading {
   font-size: var(--text-heading);
   line-height: var(--leading-tight);
+  overflow-wrap: anywhere;
 }
 
 .heading--lg {
@@ -62,6 +63,7 @@
   align-items: center;
   gap: 0.65rem;
   min-height: 2.75rem;
+  overflow-wrap: anywhere;
 }
 
 .button {

@@ -69,8 +69,9 @@ export default defineNuxtConfig({
       { name: 'Gabarito', provider: 'google', global: true },
       { name: 'Nunito Sans', provider: 'google', global: true },
       {
-        name: 'Lexend',
-        provider: 'google',
+        name: 'OpenDyslexic',
+        provider: 'fontsource',
+        weights: [400, 700],
         global: true,
         preload: false,
       },
