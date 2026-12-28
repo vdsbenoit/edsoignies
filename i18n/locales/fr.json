@@ -7,6 +7,10 @@
     "easy": {
       "title": "Version facile à lire, Les enfants de la différence de Soignies",
       "description": "La présentation de l’association en français facile à lire et à comprendre : qui nous sommes, nos activités, comment nous aider et nous contacter."
+    },
+    "privacy": {
+      "title": "Vie privée, Les enfants de la différence de Soignies",
+      "description": "Pas de cookie, pas de publicité : ce que notre site mesure, ce qu’il ne garde pas et comment refuser les statistiques."
     }
   },
   "nav": {
@@ -19,7 +23,8 @@
     "contact": "Contact",
     "support": "Nous soutenir",
     "language": "Langue : {name}",
-    "top": "Revenir en haut"
+    "top": "Revenir en haut",
+    "privacy": "Vie privée"
   },
   "reading": {
     "label": "Aide à la lecture",
@@ -232,5 +237,20 @@
       "button": "Écrire un e-mail",
       "address": "Notre adresse est :"
     }
-  }
+  },
+  "privacy": {
+    "title": "Vie privée",
+    "statistics": "Ce site n’utilise aucun cookie. Il compte les pages vues avec l’outil Umami (Umami Software, États-Unis). À chaque page ouverte, Umami reçoit l’adresse de la page, votre adresse IP et le nom de votre navigateur. Il en déduit le pays et le type d’appareil. L’adresse IP n’est pas enregistrée dans les statistiques.",
+    "purpose": "Ces chiffres nous servent uniquement à savoir si le site est utile (intérêt légitime). Ils ne permettent pas de vous reconnaître. Les statistiques sont stockées sur le serveur européen d’Umami. Si des données techniques passent hors d’Europe, les clauses types de la Commission européenne s’appliquent.",
+    "controller": "Responsable : {name}.",
+    "rights": "Pour consulter, corriger ou effacer vos données, écrivez à",
+    "optOut": {
+      "on": "Les statistiques sont activées.",
+      "off": "Les statistiques sont désactivées dans ce navigateur.",
+      "disable": "Refuser les statistiques",
+      "enable": "Accepter les statistiques",
+      "failed": "Votre navigateur bloque l’enregistrement de ce choix ou refuse déjà le suivi."
+    }
+  },
+  "credit": "Site offert et maintenu par"
 }

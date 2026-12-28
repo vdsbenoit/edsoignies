@@ -15,6 +15,7 @@ Static website of the association, built with Nuxt, in French (default), Dutch a
 ## Common changes
 
 - **Floating words around the heart:** `features.wordCloud` in `app/app.config.ts`. Set it to `false` to remove them; the heart then grows to fill the space.
+- **Statistics:** `umami.websiteId` in `app/app.config.ts`, see [docs/analytics.md](docs/analytics.md).
 - **Texts:** `i18n/locales/{fr,nl,en}.json`. The three files must keep the same keys.
 - **Email, IBAN, address, Facebook page:** `app/data/association.ts`. The QR code image `public/images/qr-don.png` contains the IBAN and must be regenerated if the account changes.
 - **Photos:** `public/images`. They are free Unsplash photos, to be replaced by the association's own. Keep the file names, and update the `imageAlt` texts.

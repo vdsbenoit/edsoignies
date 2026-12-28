@@ -59,12 +59,16 @@ const bold = (text: string) => `**${text}**`
     </main>
     <footer class="section--tint easy-footer">
       <BackToTop />
+      <SiteCredit />
     </footer>
   </div>
 </template>
 
 <style scoped>
 .easy-footer {
+  display: grid;
+  justify-items: center;
+  gap: 1.5rem;
   padding-bottom: 4rem;
 }
 </style>

@@ -32,6 +32,7 @@ import { association } from '~/data/association'
         </div>
       </div>
       <BackToTop />
+      <SiteCredit />
     </div>
   </footer>
 </template>

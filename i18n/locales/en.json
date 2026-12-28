@@ -7,6 +7,10 @@
     "easy": {
       "title": "Easy read version, Les enfants de la différence de Soignies",
       "description": "Our association in easy-to-read English: who we are, what we do, how to help us and how to contact us."
+    },
+    "privacy": {
+      "title": "Privacy, Les enfants de la différence de Soignies",
+      "description": "No cookies, no ads: what our website measures, what it does not keep and how to refuse statistics."
     }
   },
   "nav": {
@@ -19,7 +23,8 @@
     "contact": "Contact",
     "support": "Support us",
     "language": "Language: {name}",
-    "top": "Back to top"
+    "top": "Back to top",
+    "privacy": "Privacy"
   },
   "reading": {
     "label": "Reading help",
@@ -232,5 +237,20 @@
       "button": "Write an email",
       "address": "Our address is:"
     }
-  }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "statistics": "This website uses no cookies. It counts page views with Umami (Umami Software, United States). Each time you open a page, Umami receives the address of that page, your IP address and the name of your browser. It uses them to work out the country and the type of device. The IP address is not saved in the statistics.",
+    "purpose": "We only use these figures to know whether the website is useful (legitimate interest). They cannot be used to recognize you. The statistics are stored on Umami’s European server. If technical data passes outside Europe, the European Commission’s standard contractual clauses apply.",
+    "controller": "Controller: {name}.",
+    "rights": "To see, correct or delete your data, write to",
+    "optOut": {
+      "on": "Statistics are on.",
+      "off": "Statistics are off in this browser.",
+      "disable": "Refuse statistics",
+      "enable": "Allow statistics",
+      "failed": "Your browser blocks saving this choice or already refuses tracking."
+    }
+  },
+  "credit": "Website donated and maintained by"
 }

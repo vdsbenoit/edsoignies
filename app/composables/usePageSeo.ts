@@ -1,6 +1,6 @@
 import { association } from '~/data/association'
 
-export function usePageSeo(page: 'home' | 'easy') {
+export function usePageSeo(page: 'home' | 'easy' | 'privacy') {
   const { t } = useI18n()
   const site = useSiteConfig()
   const title = () => t(`seo.${page}.title`)

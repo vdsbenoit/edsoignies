@@ -7,6 +7,10 @@
     "easy": {
       "title": "Makkelijk te lezen versie, Les enfants de la différence de Soignies",
       "description": "Onze vereniging voorgesteld in makkelijke taal: wie we zijn, wat we doen, hoe u kunt helpen en hoe u ons bereikt."
+    },
+    "privacy": {
+      "title": "Privacy, Les enfants de la différence de Soignies",
+      "description": "Geen cookies, geen reclame: wat onze website meet, wat ze niet bijhoudt en hoe u de statistieken weigert."
     }
   },
   "nav": {
@@ -19,7 +23,8 @@
     "contact": "Contact",
     "support": "Steun ons",
     "language": "Taal: {name}",
-    "top": "Terug naar boven"
+    "top": "Terug naar boven",
+    "privacy": "Privacy"
   },
   "reading": {
     "label": "Leeshulp",
@@ -232,5 +237,20 @@
       "button": "Schrijf een e-mail",
       "address": "Ons adres is:"
     }
-  }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "statistics": "Deze website gebruikt geen cookies. Ze telt de bekeken pagina’s met Umami (Umami Software, Verenigde Staten). Telkens als u een pagina opent, ontvangt Umami het adres van die pagina, uw IP-adres en de naam van uw browser. Daaruit worden het land en het type toestel afgeleid. Het IP-adres wordt niet in de statistieken bewaard.",
+    "purpose": "We gebruiken deze cijfers alleen om te weten of de website nuttig is (gerechtvaardigd belang). We kunnen u er niet mee herkennen. De statistieken worden bewaard op de Europese server van Umami. Als technische gegevens buiten Europa terechtkomen, gelden de modelcontractbepalingen van de Europese Commissie.",
+    "controller": "Verantwoordelijke: {name}.",
+    "rights": "Wilt u uw gegevens inzien, verbeteren of wissen? Schrijf naar",
+    "optOut": {
+      "on": "De statistieken staan aan.",
+      "off": "De statistieken staan uit in deze browser.",
+      "disable": "Statistieken weigeren",
+      "enable": "Statistieken toestaan",
+      "failed": "Uw browser blokkeert het bewaren van deze keuze of weigert tracking al."
+    }
+  },
+  "credit": "Website aangeboden en onderhouden door"
 }
