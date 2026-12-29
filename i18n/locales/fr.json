@@ -1,8 +1,8 @@
 {
   "seo": {
     "home": {
-      "title": "Les enfants de la différence de Soignies, asbl handicap mental",
-      "description": "Depuis 2005, nos bénévoles accompagnent à Soignies les enfants et les jeunes porteurs d’une déficience intellectuelle et leurs familles : activités le week-end, répit, soutien."
+      "title": "Les enfants de la différence de Soignies, asbl handicap intellectuel",
+      "description": "Depuis 2005, nos bénévoles accompagnent à Soignies les enfants et les jeunes en situation de handicap intellectuel et leurs familles : activités le week-end, répit, soutien."
     },
     "easy": {
       "title": "Version facile à lire, Les enfants de la différence de Soignies",
@@ -39,7 +39,7 @@
   },
   "hero": {
     "tagline": "Grandir différent, mais jamais seul.",
-    "text": "Depuis 2005, nos bénévoles entourent les enfants et les jeunes porteurs d’une déficience intellectuelle, leurs parents, leurs frères et leurs sœurs.",
+    "text": "Depuis 2005, nos bénévoles entourent les enfants et les jeunes en situation de handicap intellectuel, leurs parents, leurs frères et leurs sœurs.",
     "support": "Soutenir l’association",
     "contact": "Nous contacter",
     "imageAlt": "Le cœur du logo : un jeune garçon porteur de trisomie sourit dans le pétale de gauche, une jeune femme porteuse de trisomie serre son chien dans le pétale de droite"
@@ -76,7 +76,7 @@
   },
   "history": {
     "title": "Tout a commencé en 2005",
-    "text1": "Des bénévoles de Soignies décident d’agir près de chez eux, pour des enfants autistes, porteurs de trisomie ou d’un autre handicap mental. L’idée n’a pas changé : accueillir, rester proche, respecter la dignité de chacun.",
+    "text1": "Des bénévoles de Soignies décident d’agir près de chez eux, pour des enfants autistes, porteurs de trisomie ou dans une autre situation de handicap intellectuel. L’idée n’a pas changé : accueillir, rester proche, respecter la dignité de chacun.",
     "text2": "Au fil des ans, nous avons varié les activités, renouvelé l’équipe et noué des liens avec des acteurs de la région. Nous avons grandi sans jamais dépasser nos moyens.",
     "text3": "Aujourd’hui encore, notre asbl est petite et tenue par des bénévoles. Elle travaille au plus près des familles, avec le soutien de l’école d’enseignement spécialisé La Source et de la ville de Soignies.",
     "imageAlt": "Un homme et un jeune homme à casquette rient aux éclats, face à face"
@@ -168,7 +168,7 @@
         "Nous sommes une **association**.",
         "Une association est un groupe de personnes.",
         "Ces personnes ont un projet ensemble.",
-        "Nous aidons des jeunes avec un handicap intellectuel.",
+        "Nous aidons des jeunes en situation de handicap intellectuel.",
         "Nous aidons aussi leurs familles."
       ]
     },
